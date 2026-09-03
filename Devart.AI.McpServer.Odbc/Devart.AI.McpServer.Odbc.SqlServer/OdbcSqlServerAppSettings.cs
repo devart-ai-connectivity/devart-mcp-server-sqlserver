@@ -1,4 +1,4 @@
-// --------------------------------------------------------------------------
+﻿// --------------------------------------------------------------------------
 // <copyright file="OdbcSqlServerAppSettings.cs" company="Devart">
 //
 // Copyright (c) Devart. ALL RIGHTS RESERVED
@@ -15,5 +15,12 @@ namespace Devart.AI.McpServer.Odbc.SqlServer
     public override string SourceName => "SQL Server";
 
     public override bool OnPremise => true;
+
+    public override string Driver => Properties.ProductInfo.Driver;
+
+    public override string DriverUrl => Properties.ProductInfo.DriverUrl;
+
+
+    public override string DriverDll => Properties.ProductInfo.DriverDll;
   }
 }

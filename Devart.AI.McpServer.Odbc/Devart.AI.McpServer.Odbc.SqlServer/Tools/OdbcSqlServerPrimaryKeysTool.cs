@@ -1,4 +1,4 @@
-// --------------------------------------------------------------------------
+﻿// --------------------------------------------------------------------------
 // <copyright file="OdbcSqlServerPrimaryKeysTool.cs" company="Devart">
 //
 // Copyright (c) Devart. ALL RIGHTS RESERVED
@@ -11,10 +11,10 @@ using System.Data;
 using System.Data.Common;
 using System.Threading;
 using System.Threading.Tasks;
-using Microsoft.Extensions.DependencyInjection;
 using Devart.AI.McpServer.Extensions;
 using Devart.AI.McpServer.Interfaces;
 using Devart.AI.McpServer.Tools;
+using Microsoft.Extensions.DependencyInjection;
 
 namespace Devart.AI.McpServer.Odbc.SqlServer.Tools
 {
@@ -65,7 +65,7 @@ namespace Devart.AI.McpServer.Odbc.SqlServer.Tools
         cmd =>
         {
           commandHelper.AddParameter(cmd, connection.Database);
-          commandHelper.AddParameter(cmd, "dbo");
+          commandHelper.AddParameter(cmd, string.IsNullOrWhiteSpace(schema) ? null : schema);
           commandHelper.AddParameter(cmd, tableName);
         },
         cancellationToken

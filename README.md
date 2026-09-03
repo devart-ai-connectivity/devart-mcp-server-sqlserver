@@ -1,5 +1,9 @@
 [![Devart MCP Server for SQL Server](https://github.com/devart-ai-connectivity/.github/blob/main/assets/cover-banner-mcp-server-for-sql-server.webp?raw=true)](https://www.devart.com/mcp/)
 
+### Version 1.1.0
+
+**[What's new](https://github.com/devart-ai-connectivity/devart-mcp-server-sqlserver/releases/latest)** · [Changelog](CHANGELOG.md)
+
 # Devart MCP Server for SQL Server
 
 Devart MCP Server for SQL Server enables AI clients to interact with your data through a secure server running in your environment. It turns a regular AI chat into a practical way to work with real-world business data — and it is faster than conventional export or manual querying.
@@ -102,7 +106,7 @@ Add the following configuration to the `mcpserver.json` file:
   "Connections": [
     {
       "Name": "my_sqlserver",
-      "ConnectionString": "Server=localhost;User Id=sqlserver;Password=your_password;Database=your_database;",
+      "ConnectionString": "Server=localhost;User Id=your_user;Password=your_password;Database=your_database;License Key=your_license_key;",
       "ProtocolType": "stdio"
     }
   ]
